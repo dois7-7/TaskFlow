@@ -2,6 +2,7 @@ ALGORITMO "Adicionar tarefa"
 
 VAR
     nomeTarefa: CARACTERE
+    listaTarefas: LISTA DE CARACTERE
 
 INICIO
     ESCREVA("Digite o nome da tarefa:")
@@ -12,6 +13,8 @@ INICIO
         ESCREVA("Digite o nome da tarefa:")
         LEIA(nomeTarefa)
     FIMENQUANTO
+
+    ADICIONE nomeTarefa À listaTarefas
 
     ESCREVA("Tarefa adicionada com sucesso!")
 
