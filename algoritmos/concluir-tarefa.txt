@@ -1,0 +1,27 @@
+ALGORITMO "Concluir tarefa"
+
+VAR
+    nomeTarefa: CARACTERE
+    tarefa: TAREFA
+    encontrou: LOGICO
+
+INICIO
+    encontrou <- FALSO
+
+    ESCREVA("Digite o nome da tarefa que deseja concluir:")
+    LEIA(nomeTarefa)
+
+    PARA CADA tarefa EM listaTarefas FACA
+        SE tarefa.nome = nomeTarefa ENTAO
+            tarefa.estado <- "Concluída"
+            encontrou <- VERDADEIRO
+        FIMSE
+    FIMPARA
+
+    SE encontrou = VERDADEIRO ENTAO
+        ESCREVA("Tarefa concluída com sucesso!")
+    SENAO
+        ESCREVA("Tarefa não encontrada.")
+    FIMSE
+
+FIMALGORITMO
