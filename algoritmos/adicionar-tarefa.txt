@@ -1,8 +1,18 @@
+ESTRUTURA DE DADOS COMPARTILHADA
+
+TIPO TAREFA
+    nome: CARACTERE
+    estado: CARACTERE
+FIMTIPO
+
+listaTarefas: LISTA DE TAREFA
+(A mesma lista é utilizada e mantida pelos dois algoritmos.)
+
 ALGORITMO "Adicionar tarefa"
 
 VAR
     nomeTarefa: CARACTERE
-    listaTarefas: LISTA DE CARACTERE
+    tarefa: TAREFA
 
 INICIO
     ESCREVA("Digite o nome da tarefa:")
@@ -14,7 +24,10 @@ INICIO
         LEIA(nomeTarefa)
     FIMENQUANTO
 
-    ADICIONE nomeTarefa À listaTarefas
+    tarefa.nome <- nomeTarefa
+    tarefa.estado <- "Pendente"
+
+    ADICIONE tarefa À listaTarefas
 
     ESCREVA("Tarefa adicionada com sucesso!")
 
