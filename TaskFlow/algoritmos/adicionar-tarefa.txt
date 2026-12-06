@@ -1,0 +1,21 @@
+ALGORITMO "Adicionar tarefa"
+
+VAR
+    nomeTarefa: CARACTERE
+    listaTarefas: LISTA DE CARACTERE
+
+INICIO
+    ESCREVA("Digite o nome da tarefa:")
+    LEIA(nomeTarefa)
+
+    ENQUANTO nomeTarefa = "" FACA
+        ESCREVA("O nome não pode ficar vazio.")
+        ESCREVA("Digite o nome da tarefa:")
+        LEIA(nomeTarefa)
+    FIMENQUANTO
+
+    ADICIONE nomeTarefa À listaTarefas
+
+    ESCREVA("Tarefa adicionada com sucesso!")
+
+FIMALGORITMO
