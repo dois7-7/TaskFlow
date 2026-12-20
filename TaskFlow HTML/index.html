@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaskFlow - Aplicação de gestão de tarefas">
+    <title>TaskFlow - Gestão de Tarefas</title>
+</head>
+<body>
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Organiza as tuas tarefas, Simplifica o teu dia.</p>
+<nav>
+    <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#nova-tarefa">Novas Tarefas</a></li>
+        <li><a href="#minhas-tarefas">Minhas Tarefas</a></li>
+    </ul>
+</nav>
+    </header>
+    <main>
+        <section id="inicio">
+            <h2>Bem-vindo ao TaskFlow</h2>
+            <p>Gere as tuas tarefas, acompanha os teus prazos
+            e mantém a tua produtividade organizada.</p>
+        </section>
+        <section id="nova-tarefa">
+
+    <h2>Adicionar nova tarefa</h2>
+
+    <form>
+
+        <div>
+            <label for="titulo">Título da tarefa:</label>
+            <input
+                type="text"
+                id="titulo"
+                name="titulo"
+                placeholder="Ex.: Estudar HTML"
+                required
+            >
+        </div>
+
+        <div>
+            <label for="descricao">Descrição:</label>
+            <textarea
+                id="descricao"
+                name="descricao"
+                placeholder="Descreve a tarefa..."
+                required
+            ></textarea>
+        </div>
+
+        <div>
+            <label for="data-limite">Data limite:</label>
+            <input
+                type="date"
+                id="data-limite"
+                name="data-limite"
+                required
+            >
+        </div>
+
+        <div>
+            <label for="prioridade">Prioridade:</label>
+            <select id="prioridade" name="prioridade" required>
+                <option value="">Seleciona uma prioridade</option>
+                <option value="baixa">Baixa</option>
+                <option value="media">Média</option>
+                <option value="alta">Alta</option>
+            </select>
+        </div>
+
+        <button type="submit">Adicionar tarefa</button>
+
+    </form>
+
+</section>
+<section id="minhas-tarefas">
+
+    <h2>Minhas tarefas</h2>
+
+    <article>
+        <h3>Estudar HTML</h3>
+
+        <p>Aprender os elementos fundamentais do HTML.</p>
+
+        <p>Data limite: 22/12/2026</p>
+
+        <p>Prioridade: Alta</p>
+
+        <p>Estado: Pendente</p>
+        <button type="button">Editar tarefa</button>
+
+<button type="button">Marcar como concluída</button>
+<button type="button">Eliminar tarefa</button>
+    </article>
+
+    <article>
+        <h3>Aprender CSS</h3>
+
+        <p>Estudar cores, estilos e organização de páginas.</p>
+
+        <p>Data limite: 25/12/2026</p>
+
+        <p>Prioridade: Média</p>
+
+        <p>Estado: Pendente</p>
+        <button type="button">Editar tarefa</button>
+
+<button type="button">Marcar como concluída</button>
+<button type="button">Eliminar tarefa</button>
+    </article>
+
+    <article>
+        <h3>Criar perfil no GitHub</h3>
+
+        <p>Organizar projetos e publicar os meus trabalhos.</p>
+
+        <p>Data limite: 20/12/2026</p>
+
+        <p>Prioridade: Baixa</p>
+
+        <p>Estado: Concluída</p>
+        <button type="button">Editar tarefa</button>
+
+<button type="button">Marcar como pendente</button>
+<button type="button">Eliminar tarefa</button>
+    </article>
+
+</section>
+    </main> 
+    <footer>
+    <p>&copy; 2026 TaskFlow. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
