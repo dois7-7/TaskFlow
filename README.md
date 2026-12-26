@@ -25,5 +25,13 @@ Nesta etapa foi desenvolvida a estrutura HTML da interface do TaskFlow, incluind
 - Listagem de tarefas fictícias.
 - Controlos para editar, alterar o estado e excluir tarefas.
 - Utilização de elementos semânticos e práticas de acessibilidade.
+## Como executar o projeto
+1. Aceda ao repositório TaskFlow no GitHub.
+2. Faça o download do projeto ou clone o repositório.
+3. Abra a pasta `TaskFlow HTML`.
+4. Localize o ficheiro `index.html`.
+5. Abra o ficheiro num navegador (Google Chrome, Firefox ou outro).
+
+Não é necessário instalar dependências ou executar um servidor para visualizar esta versão do projeto.
 
 **Nota:** Nesta etapa, os controlos são apenas representativos. As funcionalidades ainda não possuem implementação em JavaScript.
